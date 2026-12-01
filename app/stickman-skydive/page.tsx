@@ -4,7 +4,7 @@ import StickmanSkydiveClientPage from "./stickman-client";
 const title = "Stickman Skydive";
 const description = "Play Stickman Skydive in your browser: dive, pull tricks, collect rings and land safely to earn money for gear upgrades.";
 const images = [{
-    url: "/optimized_assets/game_assets/stickman-skydive-simulator/stickmanSkydivePreview.webp",
+    url: "/optimized_assets/game_assets/stickman-skydive-simulator/stickman_cover.webp",
     alt: title,
 }];
 
